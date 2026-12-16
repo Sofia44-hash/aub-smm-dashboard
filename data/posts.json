@@ -1,0 +1,75 @@
+{
+  "updated": "2026-12-15",
+  "note": "Цифри на 15.12.2026 з Meta Business Suite (внесено вручну). Після підключення Meta API оновлюються щодня.",
+  "posts": [
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-12-15T10:34:00+02:00",
+      "title": "Анонс інтенсиву 18.12: «залишилося кілька вільних місць»",
+      "format": "Кілька фото",
+      "url": "https://www.facebook.com/AubCenter/posts/pfbid035XmnUxigy5BbqTq9LEsGdz6MFAFtXAusMvMThNfwEihWqow8bkc1LgLaL9qtcjBJl",
+      "url_exact": true,
+      "views": 72, "viewers": 47, "reactions": 1, "comments": 0, "shares": 2, "saves": 0, "link_clicks": null,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    },
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-12-09T11:17:00+02:00",
+      "title": "Карусель «5 напрямів ШІ у фінансових процесах»",
+      "format": "Карусель",
+      "url": "https://www.facebook.com/AubCenter",
+      "url_exact": false,
+      "views": 771, "viewers": 430, "reactions": 3, "comments": 0, "shares": 4, "saves": 0, "link_clicks": 2,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    },
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-12-07T13:09:00+02:00",
+      "title": "Reels-анонс «Від фінансової аналітики до власного ШІ-агента»",
+      "format": "Reels",
+      "url": "https://www.facebook.com/AubCenter/reels_tab",
+      "url_exact": false,
+      "views": 157, "viewers": 100, "reactions": 3, "comments": 0, "shares": 1, "saves": 0, "link_clicks": null,
+      "avg_watch_sec": 5,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    },
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-11-26T12:37:00+02:00",
+      "title": "Reels-підсумок курсу з фінмоніторингу",
+      "format": "Reels",
+      "url": "https://www.facebook.com/AubCenter/reels_tab",
+      "url_exact": false,
+      "views": 603, "viewers": 396, "reactions": 8, "comments": 0, "shares": 3, "saves": 0, "link_clicks": null,
+      "avg_watch_sec": 5,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    },
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-11-17T16:40:00+02:00",
+      "title": "Карусель «Скільки часу забирає перевірка документів…»",
+      "format": "Карусель",
+      "url": "https://www.facebook.com/AubCenter",
+      "url_exact": false,
+      "views": 145, "viewers": 78, "reactions": 5, "comments": 0, "shares": 5, "saves": 0, "link_clicks": 0,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    },
+    {
+      "id": null,
+      "network": "facebook",
+      "published": "2026-11-11T09:28:00+02:00",
+      "title": "Reels-анонс другого набору з фінмоніторингу",
+      "format": "Reels",
+      "url": "https://www.facebook.com/AubCenter/reels_tab",
+      "url_exact": false,
+      "views": 120, "viewers": 79, "reactions": 4, "comments": 1, "shares": 0, "saves": 0, "link_clicks": 0,
+      "avg_watch_sec": 4,
+      "measured": "2026-12-15", "source": "Meta Business Suite"
+    }
+  ]
+}

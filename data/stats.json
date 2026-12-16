@@ -1,0 +1,26 @@
+{
+  "first_record": "2026-12-15",
+  "updated": "2026-12-16",
+  "networks": {
+    "facebook": {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/AubCenter",
+      "status": "manual",
+      "needs": "Додати секрет META_SYSTEM_TOKEN і змінну META_PAGE_ID у GitHub — тоді цифри оновлюватимуться щодня автоматично через Meta API.",
+      "history": [
+        { "date": "2026-12-15", "followers": 38, "source": "публічна сторінка Facebook" },
+        { "date": "2026-12-16", "followers": 38, "source": "публічна сторінка Facebook" }
+      ]
+    },
+    "instagram": {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/aub.ai.center/",
+      "status": "manual",
+      "needs": "Для охоплення, переглядів, збережень і поширень постів Instagram aub.ai.center має бути професійним акаунтом (Business або Creator), прив'язаним до сторінки Facebook, а токен Meta — мати дозволи instagram_basic та instagram_manage_insights.",
+      "history": [
+        { "date": "2026-12-16", "followers": 4, "media_count": 10, "source": "публічний профіль Instagram" }
+      ]
+    }
+  },
+  "errors": []
+}

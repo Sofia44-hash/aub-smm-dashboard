@@ -1,0 +1,52 @@
+name: Статистика Meta (щодня о 9:00 за Києвом)
+
+on:
+  schedule:
+    # GitHub рахує час в UTC. Київ = UTC+2 взимку і UTC+3 влітку,
+    # тому запускаємо двічі, а скрипт працює лише з 9:00 за Києвом і не пише двічі за день.
+    - cron: "0 6 * * *"
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Запустити зараз, незалежно від години"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: meta-stats
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Забрати цифри з Meta API
+        env:
+          META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && 'true' || 'false' }}
+        run: node scripts/fetch_meta.mjs
+      - name: Зберегти в репозиторій
+        run: |
+          git config user.name "aub-stats-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Змін немає"; exit 0; fi
+          git commit -m "Статистика Meta: $(TZ=Europe/Kyiv date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  deploy:
+    needs: collect
+    uses: ./.github/workflows/pages.yml
