@@ -35,7 +35,5 @@
       ]
     }
   },
-  "errors": [
-    "Пости Facebook: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. (код 10)"
-  ]
+  "errors": []
 }
