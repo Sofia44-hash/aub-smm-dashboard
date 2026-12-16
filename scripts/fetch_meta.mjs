@@ -110,7 +110,7 @@ for (const p of (fbPosts?.data || [])) {
   apiPosts.push({
     id: p.id, network: "facebook", published: p.created_time,
     title: (p.message || "").split("\n")[0].slice(0, 110) || "Пост без тексту",
-    format: p.status_type || "пост", url: p.permalink_url, url_exact: true,
+    format: ({ added_photos: "Фото", added_video: "Відео", mobile_status_update: "Текст", shared_story: "Посилання", created_event: "Подія" })[p.status_type] || "Пост", url: p.permalink_url, url_exact: true,
     views: views ? num(views.value) : null,
     viewers: viewers ? num(viewers.value) : null,
     reactions: p.reactions?.summary?.total_count ?? null,
@@ -138,7 +138,7 @@ if (igAcc) {
     apiPosts.push({
       id: m.id, network: "instagram", published: m.timestamp,
       title: (m.caption || "").split("\n")[0].slice(0, 110) || "Пост без підпису",
-      format: m.media_product_type === "REELS" ? "Reels" : m.media_type === "CAROUSEL_ALBUM" ? "Карусель" : m.media_type,
+      format: m.media_product_type === "REELS" ? "Reels" : ({ CAROUSEL_ALBUM: "Карусель", IMAGE: "Фото", VIDEO: "Відео" })[m.media_type] || m.media_type,
       url: m.permalink, url_exact: true,
       views: await get(["views"]), viewers: await get(["reach"]),
       reactions: m.like_count ?? null, comments: m.comments_count ?? null,
