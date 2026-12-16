@@ -248,14 +248,14 @@
 
       if (posts.length) {
         var ranked = posts.filter(function (p) { return p.viewers != null; }).slice().sort(function (a, b) { return b.viewers - a.viewers; });
-        var top = ranked.slice(0, 3), bottom = ranked.slice(-3).reverse().filter(function (p) { return top.indexOf(p) < 0; });
+        var top = ranked.slice(0, 3), bottom = ranked.filter(function (p) { return todayN - dayNum(kyivDate(p.published)) >= 3; }).slice(-3).reverse().filter(function (p) { return top.indexOf(p) < 0; });
         function li(p, i) {
           return '<li><span class="rank">' + (i + 1) + "</span>" + postLink(p) + '<div class="meta">' + fd(kyivDate(p.published)) + " · " + esc(p.format) +
             " · глядачі " + n(p.viewers) + " · поширення " + n(p.shares) + " · реакції " + n(p.reactions) + (p.link_clicks != null ? " · кліки на форму " + n(p.link_clicks) : "") + "</div></li>";
         }
         out += '<div class="grid g2" style="margin-top:14px">';
         out += '<div class="card"><h3>Найкращі пости</h3><p class="small muted" style="margin:0">За кількістю глядачів, весь час</p><ul class="plist">' + top.map(li).join("") + "</ul></div>";
-        out += '<div class="card"><h3>Найслабші пости</h3><p class="small muted" style="margin:0">За кількістю глядачів, весь час</p><ul class="plist">' + bottom.map(li).join("") + "</ul></div>";
+        out += '<div class="card"><h3>Найслабші пости</h3><p class="small muted" style="margin:0">За кількістю глядачів, весь час; без постів, молодших за 3 дні</p><ul class="plist">' + bottom.map(li).join("") + "</ul></div>";
         out += "</div>";
 
         out += '<details class="arch" style="margin-top:14px"><summary>Усі пости таблицею</summary><div class="tbl-wrap" style="padding:8px 12px"><table><thead><tr><th>Дата</th><th>Пост</th><th>Формат</th>' +
