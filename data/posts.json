@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Цифри щодня з Meta Graph API. Збереження постів Facebook API не віддає.",
   "posts": [
     {
       "id": "1236256129579346_122157090549472693",
       "network": "facebook",
       "published": "2026-12-15T08:34:25+0000",
-      "title": "Анонс інтенсиву 18.12: «залишилося кілька вільних місць»",
-      "format": "Кілька фото",
+      "title": "Уже 18 грудня стартує практичний інтенсив із застосування ШІ у фінансовому менеджменті банків. Залишилося лише",
+      "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122157090549472693",
       "url_exact": true,
-      "views": 214,
-      "viewers": 125,
+      "views": 250,
+      "viewers": 143,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "link_clicks": 1,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
       "id": "1236256129579346_122154918987472693",
       "network": "facebook",
       "published": "2026-12-09T09:17:48+0000",
-      "title": "Карусель «5 напрямів ШІ у фінансових процесах»",
-      "format": "Карусель",
+      "title": "Зведення даних, аналіз виконання бюджету, сценарне прогнозування, підготовка звітів для керівництва — ШІ може ",
+      "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122154918987472693",
       "url_exact": true,
-      "views": 796,
-      "viewers": 440,
+      "views": 814,
+      "viewers": 448,
       "reactions": 3,
       "comments": 0,
       "shares": 4,
       "saves": 0,
-      "link_clicks": 2,
-      "measured": "2026-12-16",
+      "link_clicks": 3,
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
       "id": "1236256129579346_122153518083472693",
       "network": "facebook",
       "published": "2026-12-07T11:09:11+0000",
-      "title": "Reels-анонс «Від фінансової аналітики до власного ШІ-агента»",
-      "format": "Reels",
+      "title": "Від фінансової аналітики до власного ШІ-агента — за два дні практичного навчання!",
+      "format": "Відео",
       "url": "https://www.facebook.com/reel/2592164517958119/",
       "url_exact": true,
-      "views": 165,
-      "viewers": 102,
+      "views": 167,
+      "viewers": 103,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 5,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
       "id": "1236256129579346_122146269549472693",
       "network": "facebook",
       "published": "2026-11-26T10:38:05+0000",
-      "title": "Reels-підсумок курсу з фінмоніторингу",
-      "format": "Reels",
+      "title": "Два дні інтенсивного навчання, практичних завдань і нових можливостей використання штучного інтелекту!",
+      "format": "Відео",
       "url": "https://www.facebook.com/reel/1656044126014482/",
       "url_exact": true,
       "views": 609,
@@ -73,15 +73,15 @@
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 5,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
       "id": "1236256129579346_122142779547472693",
       "network": "facebook",
       "published": "2026-11-17T14:40:24+0000",
-      "title": "Карусель «Скільки часу забирає перевірка документів…»",
-      "format": "Карусель",
+      "title": "Скільки часу у вашій щоденній роботі забирають перевірка документів, аналіз транзакцій і пошук розбіжностей у ",
+      "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122142779547472693",
       "url_exact": true,
       "views": 141,
@@ -91,15 +91,15 @@
       "shares": 5,
       "saves": 0,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
       "id": "1236256129579346_122140017891472693",
       "network": "facebook",
       "published": "2026-11-11T07:29:09+0000",
-      "title": "Reels-анонс другого набору з фінмоніторингу",
-      "format": "Reels",
+      "title": "Як використовувати штучний інтелект для аналізу КБВ, PEP, фінансових операцій та виявлення підозрілих транзакц",
+      "format": "Відео",
       "url": "https://www.facebook.com/reel/1645340127057282/",
       "url_exact": true,
       "views": 115,
@@ -110,7 +110,7 @@
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 4,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -128,7 +128,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -146,7 +146,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -164,7 +164,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -182,7 +182,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -200,7 +200,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -218,7 +218,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -236,7 +236,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -254,7 +254,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -272,7 +272,7 @@
       "shares": 2,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -290,7 +290,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -301,14 +301,14 @@
       "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122157435585472693",
       "url_exact": true,
-      "views": 0,
-      "viewers": 0,
-      "reactions": 0,
+      "views": 20,
+      "viewers": 9,
+      "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": null,
-      "link_clicks": 0,
-      "measured": "2026-12-16",
+      "link_clicks": 1,
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -326,7 +326,7 @@
       "shares": 1,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -344,7 +344,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -362,7 +362,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -380,7 +380,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -398,7 +398,7 @@
       "shares": 1,
       "saves": null,
       "link_clicks": 1,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -416,7 +416,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -434,7 +434,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 6,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -452,7 +452,7 @@
       "shares": 2,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -470,7 +470,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -488,7 +488,7 @@
       "shares": 6,
       "saves": null,
       "link_clicks": 14,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -506,7 +506,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -524,7 +524,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -542,7 +542,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -553,14 +553,14 @@
       "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122101593435472693",
       "url_exact": true,
-      "views": 1098,
+      "views": 1100,
       "viewers": 563,
       "reactions": 11,
       "comments": 1,
       "shares": 4,
       "saves": null,
       "link_clicks": 2,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     },
     {
@@ -578,7 +578,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-16",
+      "measured": "2026-12-17",
       "source": "Meta Graph API"
     }
   ]

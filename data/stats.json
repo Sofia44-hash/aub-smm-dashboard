@@ -1,6 +1,6 @@
 {
   "first_record": "2026-12-15",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "networks": {
     "facebook": {
       "label": "Facebook",
@@ -17,6 +17,16 @@
           "date": "2026-12-16",
           "followers": 38,
           "source": "публічна сторінка Facebook"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "Meta Graph API",
+          "followers": 38,
+          "day": {
+            "page_views": 254,
+            "page_viewers": 132,
+            "page_engagements": 8
+          }
         }
       ]
     },
@@ -31,6 +41,12 @@
           "followers": 4,
           "media_count": 10,
           "source": "публічний профіль Instagram"
+        },
+        {
+          "date": "2026-12-17",
+          "followers": 4,
+          "media_count": 10,
+          "source": "Meta Graph API"
         }
       ]
     }
