@@ -1,6 +1,6 @@
 {
   "first_record": "2026-12-15",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "networks": {
     "facebook": {
       "label": "Facebook",
@@ -57,6 +57,16 @@
             "page_viewers": 15,
             "page_engagements": 0
           }
+        },
+        {
+          "date": "2026-12-21",
+          "source": "Meta Graph API",
+          "followers": 38,
+          "day": {
+            "page_views": 17,
+            "page_viewers": 12,
+            "page_engagements": 1
+          }
         }
       ]
     },
@@ -92,6 +102,12 @@
         },
         {
           "date": "2026-12-20",
+          "followers": 4,
+          "media_count": 10,
+          "source": "Meta Graph API"
+        },
+        {
+          "date": "2026-12-21",
           "followers": 4,
           "media_count": 10,
           "source": "Meta Graph API"
