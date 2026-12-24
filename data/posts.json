@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Цифри щодня з Meta Graph API. Збереження постів Facebook API не віддає.",
   "posts": [
     {
@@ -10,14 +10,14 @@
       "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122157090549472693",
       "url_exact": true,
-      "views": 290,
-      "viewers": 165,
+      "views": 291,
+      "viewers": 166,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "link_clicks": 1,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -28,14 +28,14 @@
       "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122154918987472693",
       "url_exact": true,
-      "views": 971,
-      "viewers": 530,
+      "views": 978,
+      "viewers": 534,
       "reactions": 3,
       "comments": 0,
       "shares": 4,
       "saves": 0,
       "link_clicks": 3,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -46,15 +46,15 @@
       "format": "Відео",
       "url": "https://www.facebook.com/reel/2592164517958119/",
       "url_exact": true,
-      "views": 180,
-      "viewers": 113,
+      "views": 181,
+      "viewers": 114,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 5,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -65,15 +65,15 @@
       "format": "Відео",
       "url": "https://www.facebook.com/reel/1656044126014482/",
       "url_exact": true,
-      "views": 619,
-      "viewers": 407,
+      "views": 620,
+      "viewers": 408,
       "reactions": 9,
       "comments": 0,
       "shares": 3,
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 5,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -91,7 +91,7 @@
       "shares": 5,
       "saves": 0,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -110,7 +110,7 @@
       "saves": 0,
       "link_clicks": 0,
       "avg_watch_sec": 4,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -128,7 +128,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -146,7 +146,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -164,7 +164,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -182,7 +182,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -200,7 +200,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -218,7 +218,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -236,7 +236,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -254,7 +254,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -272,7 +272,7 @@
       "shares": 2,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -290,7 +290,7 @@
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -308,7 +308,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 1,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -319,14 +319,14 @@
       "format": "Відео",
       "url": "https://www.facebook.com/reel/1123395146753904/",
       "url_exact": true,
-      "views": 465,
-      "viewers": 330,
+      "views": 466,
+      "viewers": 331,
       "reactions": 7,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -344,7 +344,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -362,7 +362,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -380,7 +380,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -391,14 +391,14 @@
       "format": "Відео",
       "url": "https://www.facebook.com/reel/1067652899391886/",
       "url_exact": true,
-      "views": 250,
-      "viewers": 144,
+      "views": 251,
+      "viewers": 145,
       "reactions": 7,
       "comments": 2,
       "shares": 1,
       "saves": null,
       "link_clicks": 1,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -416,7 +416,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -434,7 +434,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 6,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -452,7 +452,7 @@
       "shares": 2,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -470,7 +470,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -488,7 +488,7 @@
       "shares": 6,
       "saves": null,
       "link_clicks": 14,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -506,7 +506,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -524,7 +524,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -542,7 +542,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -560,7 +560,7 @@
       "shares": 4,
       "saves": null,
       "link_clicks": 2,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -578,7 +578,7 @@
       "shares": 0,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -593,10 +593,10 @@
       "viewers": 12,
       "reactions": 1,
       "comments": 0,
-      "shares": 2,
+      "shares": 1,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -607,14 +607,14 @@
       "format": "Фото",
       "url": "https://www.facebook.com/122157437313472693/posts/122159254797472693",
       "url_exact": true,
-      "views": 55,
-      "viewers": 38,
+      "views": 64,
+      "viewers": 45,
       "reactions": 1,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "link_clicks": 0,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     },
     {
@@ -625,14 +625,32 @@
       "format": "Фото",
       "url": "https://www.instagram.com/p/DhP1CiCnp65/",
       "url_exact": true,
-      "views": 0,
-      "viewers": 0,
-      "reactions": 0,
+      "views": 2,
+      "viewers": 1,
+      "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "link_clicks": null,
-      "measured": "2026-12-23",
+      "measured": "2026-12-24",
+      "source": "Meta Graph API"
+    },
+    {
+      "id": "1236256129579346_122159595285472693",
+      "network": "facebook",
+      "published": "2026-12-23T13:59:54+0000",
+      "title": "Від фінансової аналітики до створення власного ШІ-агента — за два дні! 🚀",
+      "format": "Відео",
+      "url": "https://www.facebook.com/reel/1585579154631715/",
+      "url_exact": true,
+      "views": 28,
+      "viewers": 23,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": null,
+      "link_clicks": 0,
+      "measured": "2026-12-24",
       "source": "Meta Graph API"
     }
   ]
