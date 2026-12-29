@@ -1,6 +1,6 @@
 {
   "first_record": "2026-12-15",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "networks": {
     "facebook": {
       "label": "Facebook",
@@ -137,6 +137,15 @@
             "page_viewers": 5,
             "page_engagements": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Meta Graph API",
+          "followers": 39,
+          "day": {
+            "page_viewers": 5,
+            "page_engagements": 0
+          }
         }
       ]
     },
@@ -223,9 +232,19 @@
           "followers": 4,
           "media_count": 11,
           "source": "Meta Graph API"
+        },
+        {
+          "date": "2026-12-29",
+          "followers": 4,
+          "media_count": 11,
+          "source": "Meta Graph API"
         }
       ]
     }
   },
-  "errors": []
+  "errors": [
+    "Сторінка: page_views: жодна з метрик (page_media_view, page_impressions) недоступна",
+    "Пост (кілька): глядачі: жодна з метрик (post_total_media_view_unique, post_impressions_unique) недоступна",
+    "Пост (кілька): перегляди: жодна з метрик (post_media_view, post_impressions) недоступна"
+  ]
 }
